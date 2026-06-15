@@ -1,0 +1,19 @@
+package com.programacion.web.dto;
+
+import jakarta.xml.bind.annotation.XmlRootElement;
+import lombok.*;
+
+@Getter
+@Setter
+@Builder
+@ToString
+@AllArgsConstructor
+@NoArgsConstructor
+@XmlRootElement
+public class Customer {
+
+    private Integer id;
+    private String name;
+    private String direccion;
+
+}
